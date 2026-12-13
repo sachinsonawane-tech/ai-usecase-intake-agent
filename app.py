@@ -128,11 +128,17 @@ with registry_tab:
         src = cc2.text_input("Source it is using")
         if src:
             probs = agent.registry.check_use(aid, source=src)
-            st.success("Approved source.") if not probs else st.error("; ".join(probs))
+            if probs:
+                st.error("; ".join(probs))
+            else:
+                st.success("Approved source.")
     else:
         st.info("No approved use cases yet.")
 
 with audit_tab:
     ok, bad = agent.audit.verify()
-    st.success("Audit chain intact.") if ok else st.error("Audit chain BROKEN at entry %s." % bad)
+    if ok:
+        st.success("Audit chain intact.")
+    else:
+        st.error("Audit chain BROKEN at entry %s." % bad)
     st.dataframe([{k: e[k] for k in ("ts", "event", "rec_id", "actor")} for e in agent.audit.events()], width="stretch")
