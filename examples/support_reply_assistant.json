@@ -1,0 +1,4 @@
+{"title": "Customer support reply assistant", "business_owner": "Rahul", "description": "Drafts replies to customer emails. A support agent reviews each draft before sending.",
+ "purpose": "customer_service", "data_types": ["internal", "personal"], "data_sources": ["support tickets", "help centre articles"], "affected_groups": ["customers"],
+ "decision_role": "human_reviews_each", "takes_actions": false, "external_facing": true, "data_leaves_org": true,
+ "model_hosting": "vendor_hosted", "has_test_set": false, "has_monitoring_plan": false}

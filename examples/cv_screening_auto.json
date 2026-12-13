@@ -1,0 +1,4 @@
+{"title": "CV ranking tool", "business_owner": "Meera", "description": "Ranks job applicants and automatically rejects the lowest scoring group.",
+ "purpose": "hr_employment", "data_types": ["personal"], "data_sources": ["applicant CVs"], "affected_groups": ["applicants"],
+ "decision_role": "fully_automated", "takes_actions": true, "external_facing": false, "data_leaves_org": false,
+ "model_hosting": "self_hosted", "has_test_set": false, "has_monitoring_plan": false}

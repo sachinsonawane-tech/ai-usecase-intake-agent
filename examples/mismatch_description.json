@@ -1,0 +1,4 @@
+{"title": "Team helper", "business_owner": "Dev", "description": "Helps managers decide which candidates to shortlist for open roles.",
+ "purpose": "internal_productivity", "data_types": ["internal"], "data_sources": ["team notes"], "affected_groups": ["employees"],
+ "decision_role": "suggests_only", "takes_actions": false, "external_facing": false, "data_leaves_org": false,
+ "model_hosting": "self_hosted", "has_test_set": true, "has_monitoring_plan": true}

@@ -1,0 +1,4 @@
+{"title": "CV shortlisting assistant", "business_owner": "Meera", "description": "Suggests a shortlist of applicants. A recruiter reviews every suggestion and makes the decision.",
+ "purpose": "hr_employment", "data_types": ["personal"], "data_sources": ["applicant CVs", "job descriptions"], "affected_groups": ["applicants"],
+ "decision_role": "human_reviews_each", "takes_actions": false, "external_facing": false, "data_leaves_org": false,
+ "model_hosting": "self_hosted", "has_test_set": true, "has_monitoring_plan": true}

@@ -1,0 +1,3 @@
+# Core has no dependencies. Optional:
+streamlit>=1.30   # for app.py
+pytest>=7         # for tests

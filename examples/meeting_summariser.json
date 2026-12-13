@@ -1,0 +1,4 @@
+{"title": "Meeting summariser", "business_owner": "Priya", "description": "Summarises internal meeting notes for the team. A person reads every summary.",
+ "purpose": "internal_productivity", "data_types": ["internal"], "data_sources": ["meeting notes"], "affected_groups": ["employees"],
+ "decision_role": "suggests_only", "takes_actions": false, "external_facing": false, "data_leaves_org": false,
+ "model_hosting": "self_hosted", "has_test_set": true, "has_monitoring_plan": true}
